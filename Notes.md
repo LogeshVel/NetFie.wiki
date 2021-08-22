@@ -7,7 +7,7 @@
   is hosted online
 
 **NetFie Workers** 
-  the Python Scripts must be run on the local machine becoz most of the python Libraries used in NetFie requires the root access to the machine so whenever I ran the  script in my machine it will monitor (response time, traceroute, portscanning)  the Services.
+  the Python Scripts run on my local machine becoz most of the python Libraries used in NetFie requires the root access to the machine so whenever I ran the  script in my machine it will monitor (response time, traceroute, portscanning)  the Services.
 
 NetFie Device is already my ubuntu machine where I ran the scripts, so Packet Capture is done by my machine.
 
