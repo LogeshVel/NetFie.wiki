@@ -1,4 +1,4 @@
-# Welcome to the NetFie wiki!
+
 ## Short Description about NetFie
 NetFie is an network services monitoring dashboard inspired by Quokka Dashboard by @chuckablack [https://github.com/chuckablack]
 
