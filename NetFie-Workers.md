@@ -43,4 +43,18 @@ EX: The Packet Capture Script is run on my Ubuntu Machine which is the only devi
 
 _There is not much to do with NetFie Devices_
 
+
+
+# Python Libraries
+* requests - for making HTTP requests in Python
+* ping3 - for making ICMP ping
+* ntplib  - for NTP 
+* dns - for DNS
+* nmap - for Port Scanning
+* scapy - for Tracerouting
+* pyshark - for Packet Captures
+
+
+
+
 ## "In Future if I get a chance I would replace my Ubuntu Device in the NetFie Devices with the real Networking Devices (like switches,routers...) we could do much more stuffs on those devices"
