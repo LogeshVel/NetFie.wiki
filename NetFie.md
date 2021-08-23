@@ -1,6 +1,6 @@
 
 ## Short Description about NetFie
-NetFie is an network services monitoring dashboard inspired by Quokka Dashboard by @chuckablack [https://github.com/chuckablack]
+NetFie is an network services monitoring dashboard inspired by Quokka Dashboard by  [Chuck Black](https://github.com/chuckablack)
 
 ## Overview
 NetFie madeup of three major parts
