@@ -4,5 +4,6 @@ Welcome to the NetFie wiki!
 
 ### [NetFie API](https://github.com/LogeshVel/NetFie/wiki/NetFie-API)
 
+### [NetFie UI](https://github.com/LogeshVel/NetFie/wiki/NetFie-UI)
 
 
