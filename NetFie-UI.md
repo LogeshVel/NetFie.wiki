@@ -10,7 +10,7 @@ _NetFie UI gets the devices and services data from the NetFie API which I have h
 
 [Here is the link for NetFie UI](https://netfie-9d483.web.app/#/)
 
-For the First time when you try to open the NetFie UI it takes sometime (i am not sure what might be the reason) nearly 20 to 30 secs. 
+For the First time when you try to open the NetFie UI it takes sometime nearly 20 to 30 secs to transfer all the files (I know its a long wait time, thanks for your patience). 
 
 And whenever you open the NetFie UI, in the Services or Devices tab you can't see any services or devices.
 Need to refresh by using the refresh button present in the corresponding pages to get data from NetFie API. (takes sometime, depends on the network speed)
