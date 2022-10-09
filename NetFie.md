@@ -4,7 +4,7 @@ NetFie is an network services monitoring dashboard inspired by Quokka Dashboard 
 
 ## Overview
 
-![Image](https://github.com/LogeshVel/NetFie/blob/main/NetFie.png)
+![image](https://user-images.githubusercontent.com/69865283/194740531-3101867f-8e53-409b-84ec-8e07fbd1c865.png)
 
 NetFie madeup of three major parts
 1. NetFie API     - Flask API
